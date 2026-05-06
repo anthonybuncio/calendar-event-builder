@@ -1,0 +1,57 @@
+{
+  "name": "calendar-event-builder",
+  "version": "1.0.0",
+  "description": "React dropdown component to add events to Google Calendar, Apple Calendar, Outlook, and iCal",
+  "keywords": [
+    "calendar",
+    "event",
+    "builder",
+    "react",
+    "google-calendar",
+    "ics",
+    "apple-calendar",
+    "outlook"
+  ],
+  "homepage": "https://github.com/anthonybuncio/calendar-event-builder#readme",
+  "bugs": {
+    "url": "https://github.com/anthonybuncio/calendar-event-builder/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anthonybuncio/calendar-event-builder.git"
+  },
+  "license": "ISC",
+  "author": "Anthony Buncio",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
